@@ -1,0 +1,28 @@
+# Line endings: LF in the repo and in every working tree, on every OS.
+# The workspace is shared over SMB between Windows and macOS; this keeps
+# both machines from showing line-ending-only changes.
+* text=auto eol=lf
+
+# Windows-only formats keep CRLF
+*.sln  text eol=crlf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+# Binary: never convert or diff
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.webp binary
+*.pdf  binary
+*.zip  binary
+*.7z   binary
+*.gz   binary
+*.dll  binary
+*.exe  binary
+*.snk  binary
+*.pfx  binary
+*.xlsx binary
+*.docx binary
+*.pptx binary
